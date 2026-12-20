@@ -7,42 +7,98 @@
 <title>ShaazGamerAG Admin Panel</title>
 
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
   background: #080812;
   color: white;
   font-family: Arial, sans-serif;
   text-align: center;
-  padding: 25px;
+  padding: 20px;
 }
+
 .box {
   background: #19192d;
-  padding: 25px;
+  padding: 30px 20px;
   border-radius: 15px;
   max-width: 400px;
-  margin: 40px auto;
+  margin: 70px auto;
+  border: 1px solid #792cff;
 }
-h1 { color: #a66aff; }
+
+h1 {
+  color: #a66aff;
+}
+
+h2 {
+  margin-top: 25px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 20px 0;
+  border-radius: 8px;
+  border: 1px solid #792cff;
+  background: #080812;
+  color: white;
+  font-size: 16px;
+}
+
 button {
+  width: 100%;
+  padding: 14px;
   background: #792cff;
   color: white;
-  border: 0;
-  padding: 12px 25px;
+  border: none;
   border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
 }
+
+.options {
+  margin-top: 30px;
+  text-align: left;
+  line-height: 2.5;
+}
+
 </style>
 </head>
 
 <body>
+
 <div class="box">
+
 <h1>ShaazGamerAG</h1>
-<h2>Admin Panel</h2>
-<p>Welcome to your Admin Dashboard!</p>
-<p>Website Settings</p>
-<p>Contact Settings</p>
-<p>Design Settings</p>
-<p>Admin Management</p>
-<p>Secure login setup is required.</p>
+<h2>Admin Panel 🔐</h2>
+
+<p>Welcome Admin!</p>
+
+<form onsubmit="event.preventDefault(); alert('Demo only: secure login abhi setup nahi hua hai.');">
+
+<input
+type="password"
+placeholder="Enter Admin Password"
+required
+>
+
+<button type="submit">Login</button>
+
+</form>
+
+<div class="options">
+<h3>Website Settings</h3>
+<p>🌐 Website Settings</p>
+<p>📞 Contact Settings</p>
+<p>🎨 Design Settings</p>
+<p>🖼️ Image Settings</p>
+<p>🔐 Security Settings</p>
 </div>
+
+</div>
+
 </body>
 </html>
 
