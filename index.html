@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100820">
+<title>ShaazGamerAG Editor</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#100820;color:white}
+header{padding:20px;text-align:center;background:#1d1033;border-bottom:1px solid #7040a0}
+.logo{font-size:27px;font-weight:bold;color:#c99aff}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:15px}
+nav a{color:white;text-decoration:none;background:#291640;padding:10px 14px;border-radius:9px}
+.hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#26103e,#100820)}
+.hero h1{font-size:36px;color:#d6a8ff}
+.hero p{margin:18px 0;color:#ddd}
+.btn{display:inline-block;padding:13px 20px;background:#963eea;color:white;border-radius:9px;text-decoration:none;margin:6px;border:0;cursor:pointer}
+section{padding:35px 20px;text-align:center}
+section h2{color:#d6a8ff;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;max-width:950px;margin:auto}
+.card{background:#211333;padding:25px;border:1px solid #583477;border-radius:15px}
+.card p{color:#ccc;margin:12px 0}
+.contact a{display:inline-block;margin:12px}
+footer{padding:25px;text-align:center;background:#1d1033;color:#bbb}
+.notice{max-width:650px;margin:20px auto;padding:15px;border:1px solid #76509a;border-radius:10px;color:#ddd}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">⚡ ShaazGamerAG Editor</div>
+ <p>Professional Video Editing</p>
+</header>
+<nav>
+ <a href="#home">Home</a>
+ <a href="#services">Services</a>
+ <a href="#security">Security</a>
+ <a href="#contact">Contact</a>
+ <a href="admin/">Admin Panel</a>
+</nav>
+<div class="hero" id="home">
+ <h1>Welcome to ShaazGamerAG</h1>
+ <p>Your Creative Video Editing Destination</p>
+ <a class="btn" href="#services">Explore Services</a>
+ <a class="btn" href="#contact">Contact Me</a>
+</div>
+<section id="services">
+ <h2>Our Services</h2>
+ <div class="cards">
+  <div class="card"><h3>🎬 Video Editing</h3><p>Creative and professional video editing.</p></div>
+  <div class="card"><h3>✨ Effects</h3><p>Beautiful transitions and visual effects.</p></div>
+  <div class="card"><h3>📱 Social Media</h3><p>Content editing for social media platforms.</p></div>
+ </div>
+</section>
+<section id="security">
+ <h2>Website Security</h2>
+ <div class="cards">
+  <div class="card"><h3>🔐 Edit Mode</h3><p>Protected editing access.</p><button class="btn" onclick="securityNotice()">Edit Mode</button></div>
+  <div class="card"><h3>💾 Backup</h3><p>Protected backup and restore.</p><button class="btn" onclick="securityNotice()">Backup</button></div>
+  <div class="card"><h3>🛡️ Admin Panel</h3><p>Private administration access.</p><a class="btn" href="admin/">Open Admin</a></div>
+ </div>
+ <div class="notice" id="notice">Secure services will activate after Supabase authentication and backend setup.</div>
+</section>
+<section id="contact" class="contact">
+ <h2>Contact Us</h2>
+ <a class="btn" href="mailto:shaazgameraggofficial@gmail.com">Send Gmail</a>
+</section>
+<footer>
+ <p>© 2026 ShaazGamerAG Editor</p>
+ <p>All Rights Reserved ❤️</p>
+</footer>
+<script>
+function securityNotice(){
+ document.getElementById("notice").innerText =
+ "Security setup pending. Login and verification will work after backend integration.";
+}
+</script>
+</body>
+</html>
+
